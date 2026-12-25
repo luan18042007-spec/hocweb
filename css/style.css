@@ -2,6 +2,10 @@ h1{
     color: red;
     text-transform: uppercase;
 }
+h2 {
+    color: blue;
+    text-transform: uppercase;
+}
 img{
     width: 20%
 }
